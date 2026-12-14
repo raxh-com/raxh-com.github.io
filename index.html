@@ -1216,7 +1216,7 @@
     <section class="cv-block">
       <div class="cv-label" data-i18n="lblProfile">Professional Profile</div>
       <p class="cv-profile" data-i18n="profileText">
-        Industrial Civil Engineer with a multidisciplinary foundation spanning quantitative analytics, operational strategy, and entrepreneurship. Track record at CORFO — Chile's premier national innovation and economic development agency — alongside industrial operations in the mining services sector, and founder of RTR, a small digital-solutions business (SME) building custom web and SaaS products for real clients. Based in Perth, I work as an AI &amp; automation contractor at Bright Connect on eXtensa, a distributed-energy platform, and lead the Innovation Area of a mining maintenance workshop in northern Chile remotely. Master of Commerce student at The University of Western Australia since July 2026.
+        Industrial Civil Engineer with a multidisciplinary foundation spanning quantitative analytics, operational strategy, and entrepreneurship. Track record at CORFO — Chile's premier national innovation and economic development agency — alongside industrial operations in the mining services sector, and founder of RTR, a small digital-solutions business (SME) building custom web and SaaS products for real clients. Based in Perth, I work as a freelance IT consultant for Bright Connect on eXtensa, a distributed-energy platform, and remotely build a company-wide operations platform for a mining maintenance workshop in northern Chile. Master of Commerce student at The University of Western Australia since July 2026.
       </p>
     </section>
 
@@ -1226,28 +1226,29 @@
 
       <div class="cv-entry">
         <div class="cv-entry-header">
-          <div class="cv-entry-role" data-i18n="expBcRole">Bright Connect Pty Ltd — AI &amp; Automation Assistant</div>
+          <div class="cv-entry-role" data-i18n="expBcRole">Bright Connect Pty Ltd — IT Consultant (Freelance)</div>
           <div class="cv-entry-date" data-i18n="expBcDate">Aug 2026 – Present</div>
         </div>
-        <div class="cv-entry-org" data-i18n="expBcOrg">Energy-technology company (eXtensa platform) · Perth, Western Australia</div>
+        <div class="cv-entry-org" data-i18n="expBcOrg">Energy retailer &amp; technology company · Perth, Western Australia · Independent contractor (ABN)</div>
         <ul class="cv-bullets">
-          <li data-i18n="expBcB1">Contractor on eXtensa, the company's platform for monitoring and dispatching home solar-and-battery systems: Cloudflare Workers services, a Supabase/PostgreSQL data layer and MQTT-connected site gateways</li>
+          <li data-i18n="expBcB1">Engaged as an independent contractor for IT consulting and implementation on eXtensa, the company's platform for monitoring, optimising and dispatching home solar-and-battery systems: Cloudflare Workers services, a Supabase/PostgreSQL data layer and MQTT-connected site gateways</li>
           <li data-i18n="expBcB2">Authored about 166 merged pull requests in the platform monorepo between September and December 2026, close to 28% of everything merged, inside a review-gated workflow with CI, security scanning and append-only decision records</li>
-          <li data-i18n="expBcB3">Built and commissioned the local control path on a test rig: Sungrow inverter Modbus register mapping, gateway telemetry over MQTT with mutual TLS, a device-credential registry, and the move from a pilot broker to the company's EMQX cluster</li>
-          <li data-i18n="expBcB4">Day-to-day operations: daily health checks of live sites, watchdog alerting, incident diagnosis from logs and telemetry, and plain-English status reports for the directors</li>
-          <li data-i18n="expBcB5">Also contributed to the customer-facing client portal (React, built with Lovable)</li>
+          <li data-i18n="expBcB3">Customer portal: built the signed-in panels (savings value, CO₂, battery health, demand and monthly usage), each checked against production data before release, and carried a new UI/UX design into production across the four portals: customers, operations console, assessment tool and partners</li>
+          <li data-i18n="expBcB4">Hardware and control: commissioned a test rig (Sungrow inverter Modbus mapping, gateway telemetry over MQTT with mutual TLS, a device-credential registry, migration to the company's EMQX broker) and ran staged live-control tests on a real inverter with an emergency-stop path</li>
+          <li data-i18n="expBcB5">Optimiser evaluation: tested new versions of the battery-dispatch optimiser in shadow mode with replays and statistical tests (exact Wilcoxon over 98 site-days) before any go-live decision</li>
+          <li data-i18n="expBcB6">Operations: daily health checks of live sites, watchdog alerting, an AI agent that summarises the alert channels, and plain-English status reports for the directors</li>
         </ul>
       </div>
 
       <div class="cv-entry">
         <div class="cv-entry-header">
-          <div class="cv-entry-role" data-i18n="expNaxInnRole">Servicios Naxos SPA — Innovation Area &amp; Management Platform</div>
+          <div class="cv-entry-role" data-i18n="expNaxInnRole">Servicios Naxos SPA — Company-Wide Operations Platform</div>
           <div class="cv-entry-date" data-i18n="expNaxInnDate">Sep 2026 – Present</div>
         </div>
         <div class="cv-entry-org" data-i18n="expNaxInnOrg">Mining maintenance workshop · Pozo Almonte, Chile · Remote from Perth</div>
         <ul class="cv-bullets">
-          <li data-i18n="expNaxInnB1">Run the workshop's Innovation Area, approved in September 2026 with one objective: knowing the real margin of every work order by September 2027</li>
-          <li data-i18n="expNaxInnB2">Since November 2026 the work runs on the company's own operations platform (Supabase + Cloudflare), built with its in-house developer; I contribute through reviewed pull requests, 50 commits so far</li>
+          <li data-i18n="expNaxInnB1">Building a platform that covers the company's whole operation, from quoting and planning to warehouse, PPE, purchasing, quality and management, to ease its bottlenecks, improve the flow of work orders and bring order to information that used to live in spreadsheets and messages</li>
+          <li data-i18n="expNaxInnB2">Built together with the company's in-house developer on Supabase and Cloudflare; I contribute through reviewed pull requests, 50 commits so far</li>
           <li data-i18n="expNaxInnB3">Designed the management view: a KPI dashboard by section with a traffic-light drill-down from work order to component, 72 KPI definition cards, and an administrator profile with user management and a change log. It passed 31 usage checks and is under review</li>
           <li data-i18n="expNaxInnB4">Shipped into the platform: a common standard for every PDF (quotations, internal budgets, labour hours), the NAXOS coding module for materials and suppliers, labour-hour costing from a trades-and-rates catalogue, and client-supplied materials with alerts to management</li>
           <li data-i18n="expNaxInnB5">Wrote the platform's UI/UX principles with a measured audit: WCAG AA contrast on secondary text and tabular figures in tables</li>
@@ -1650,22 +1651,23 @@
         scrollProgress: 'Baja',
 
         lblProfile: 'Perfil Profesional',
-        profileText: 'Ingeniero Civil Industrial con una base multidisciplinaria que abarca analítica cuantitativa, estrategia operacional y emprendimiento. Experiencia en CORFO — la principal agencia nacional de innovación y desarrollo económico de Chile — junto con operaciones industriales en el sector de servicios mineros, y fundador de RTR, una pyme de soluciones digitales que construye productos web y SaaS a medida para clientes reales. Desde Perth trabajo como contratista de IA y automatización en Bright Connect, sobre eXtensa, una plataforma de energía distribuida, y dirijo a distancia el Área de Innovación de una maestranza minera del norte de Chile. Estudiante del Máster en Comercio de The University of Western Australia desde julio de 2026.',
+        profileText: 'Ingeniero Civil Industrial con una base multidisciplinaria que abarca analítica cuantitativa, estrategia operacional y emprendimiento. Experiencia en CORFO — la principal agencia nacional de innovación y desarrollo económico de Chile — junto con operaciones industriales en el sector de servicios mineros, y fundador de RTR, una pyme de soluciones digitales que construye productos web y SaaS a medida para clientes reales. Desde Perth trabajo como consultor TI freelance para Bright Connect, sobre eXtensa, una plataforma de energía distribuida, y a distancia armo una plataforma de gestión para toda una maestranza minera del norte de Chile. Estudiante del Máster en Comercio de The University of Western Australia desde julio de 2026.',
 
         lblExperience: 'Experiencia Profesional',
-        expBcRole: 'Bright Connect Pty Ltd — AI & Automation Assistant',
+        expBcRole: 'Bright Connect Pty Ltd — Consultor TI (Freelance)',
         expBcDate: 'Ago 2026 – Presente',
-        expBcOrg: 'Empresa de tecnología energética (plataforma eXtensa) · Perth, Australia Occidental',
-        expBcB1: 'Contratista en eXtensa, la plataforma de la empresa que monitorea y despacha sistemas solares con batería en hogares: servicios en Cloudflare Workers, datos en Supabase/PostgreSQL y gateways de sitio conectados por MQTT',
+        expBcOrg: 'Comercializadora de energía y empresa tecnológica · Perth, Australia Occidental · Contratista independiente (ABN)',
+        expBcB1: 'Contratado como contratista independiente para consultoría e implementación TI en eXtensa, la plataforma de la empresa que monitorea, optimiza y despacha sistemas solares con batería en hogares: servicios en Cloudflare Workers, datos en Supabase/PostgreSQL y gateways de sitio conectados por MQTT',
         expBcB2: 'Autor de unos 166 pull requests mergeados en el monorepo de la plataforma entre septiembre y diciembre de 2026, cerca del 28% de todo lo mergeado, dentro de un flujo con revisión obligatoria, CI, escaneo de seguridad y registros de decisiones que solo se agregan',
-        expBcB3: 'Construí y puse en marcha el camino de control local en un banco de pruebas: mapa de registros Modbus de inversores Sungrow, telemetría del gateway por MQTT con TLS mutuo, un registro de credenciales de dispositivos y el paso de un broker piloto al clúster EMQX de la empresa',
-        expBcB4: 'Operación diaria: chequeo de salud de los sitios en vivo, alertas del watchdog, diagnóstico de incidentes desde logs y telemetría, y reportes de estado en lenguaje claro para los directores',
-        expBcB5: 'También aporté al portal de clientes (React, construido con Lovable)',
-        expNaxInnRole: 'Servicios Naxos SPA — Área de Innovación y Plataforma de Gestión',
+        expBcB3: 'Portal de clientes: construí los paneles con inicio de sesión (valor del ahorro, CO₂, salud de la batería, demanda y consumo mensual), cada uno verificado contra datos de producción antes de publicarse, y llevé un nuevo diseño UI/UX a producción en los cuatro portales: clientes, consola de operación, herramienta de evaluación y partners',
+        expBcB4: 'Hardware y control: puse en marcha un banco de pruebas (mapa Modbus de un inversor Sungrow, telemetría del gateway por MQTT con TLS mutuo, registro de credenciales de dispositivos, migración al broker EMQX de la empresa) y corrí pruebas de control en vivo por etapas sobre un inversor real, con parada de emergencia',
+        expBcB5: 'Evaluación del optimizador: probé versiones nuevas del optimizador de despacho de baterías en modo sombra, con replays y pruebas estadísticas (Wilcoxon exacto sobre 98 sitio-días), antes de cualquier decisión de paso a producción',
+        expBcB6: 'Operación: chequeo diario de salud de los sitios en vivo, alertas del watchdog, un agente de IA que resume los canales de alertas y reportes de estado en lenguaje claro para los directores',
+        expNaxInnRole: 'Servicios Naxos SPA — Plataforma de Gestión de Toda la Empresa',
         expNaxInnDate: 'Sep 2026 – Presente',
         expNaxInnOrg: 'Maestranza de mantención minera · Pozo Almonte, Chile · Remoto desde Perth',
-        expNaxInnB1: 'Dirijo el Área de Innovación de la maestranza, aprobada en septiembre de 2026 con un solo objetivo: conocer el margen real de cada orden de trabajo a septiembre de 2027',
-        expNaxInnB2: 'Desde noviembre de 2026 el trabajo se hace sobre la plataforma de operaciones de la propia empresa (Supabase + Cloudflare), construida con su desarrollador interno; aporto mediante pull requests revisados, 50 commits hasta ahora',
+        expNaxInnB1: 'Estoy armando una plataforma que cubre la operación completa de la empresa, desde la cotización y la planificación hasta bodega, EPP, compras, calidad y gerencia, para destrabar sus cuellos de botella, mejorar el flujo de las órdenes de trabajo y ordenar información que vivía en planillas y mensajes',
+        expNaxInnB2: 'La construyo junto al desarrollador interno de la empresa sobre Supabase y Cloudflare; aporto mediante pull requests revisados, 50 commits hasta ahora',
         expNaxInnB3: 'Diseñé la vista de Gerencia: un dashboard de KPI por sección con semáforo que baja de la orden de trabajo al componente, 72 fichas de definición de KPI y un perfil administrador con gestión de usuarios y bitácora de cambios. Pasó 31 comprobaciones de uso y está en revisión',
         expNaxInnB4: 'Integrado en la plataforma: un estándar común para todos los PDF (cotizaciones, presupuestos internos, horas hombre), el módulo de codificación NAXOS para materiales y proveedores, el costeo de horas hombre desde un catálogo de cargos y tarifas, y los materiales que aporta el cliente con aviso a Gerencia',
         expNaxInnB5: 'Escribí los principios de UI/UX de la plataforma con una auditoría medida: contraste WCAG AA en el texto secundario y cifras tabulares en las tablas',
